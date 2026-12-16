@@ -81,11 +81,9 @@ The deployed runtime code hash is
 The constructor sets immutable values, so the compiler's runtime template
 differs from the deployed code.
 
-## Contributing
+## Security
 
-For a public change, describe the behavior and include a test when applicable.
-Run `bun run check` before opening a pull request. For sensitive reports,
-follow the [security policy](SECURITY.md).
+Follow the [security policy](SECURITY.md) to report a vulnerability privately.
 
 ## License
 
