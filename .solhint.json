@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "compiler-version": ["error", "0.8.36"],
+    "quotes": ["error", "double"],
+    "max-line-length": ["error", 120],
+    "const-name-snakecase": "error",
+    "contract-name-capwords": "error",
+    "event-name-capwords": "error",
+    "func-name-mixedcase": "error",
+    "modifier-name-mixedcase": "error",
+    "var-name-mixedcase": "error",
+    "func-visibility": ["error", { "ignoreConstructors": true }],
+    "state-visibility": "error",
+    "imports-on-top": "error",
+    "ordering": "error"
+  }
+}

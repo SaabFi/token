@@ -1,0 +1,31 @@
+# Dependencies
+/node_modules
+
+# Foundry artifacts
+/out
+/cache
+/broadcast
+
+# Generated output
+/dist
+/bundle
+/types
+/coverage
+
+# Environment and logs
+.env
+.env.*
+*.log
+logs/
+
+# Editors and operating systems
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+.cursor/
+.idea/
+
+# Local workspace files
+.codex/
+.serena/
+AGENTS.md
